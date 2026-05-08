@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
+
+# Database (SQLite local dev)
+*.db
+
+# Node.js / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+static/
+
+# Generated output (runtime artifacts)
+output_charts/
+output_reports/
+uploaded_historical_data*
+
+# OS
+.DS_Store
+Thumbs.db
